@@ -8,5 +8,6 @@
 ![visitekaartje](https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/50b7ba1c-b4ef-416e-804d-abdd63f34963)
 
 ## Lemuel
-![2023-09-12 (2)](https://github.com/OftewelJustin/your-tribe-squad-page/assets/144004180/af822b8a-9021-499a-a26a-ddfe3bbc30a1)
+![2023-09-20 (1)](https://github.com/OftewelJustin/your-tribe-squad-page/assets/144004180/10edec96-3c5b-4abe-9b93-2b24efc604d6)
+
 

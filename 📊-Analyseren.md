@@ -1,4 +1,4 @@
-# Team Kampvuur Sessie
+# 🔥 Team Kampvuur Sessie
 
 **Inleiding**
 

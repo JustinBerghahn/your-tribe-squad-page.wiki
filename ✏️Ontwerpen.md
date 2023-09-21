@@ -1,6 +1,6 @@
 # Alleerste schetsen
 
-![Schetsen](https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/cf7526eb-9bd7-4bc7-995a-61f62fe36a99)
+![Schetsen (1)](https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/3933865e-a850-4445-9544-806d8131c0fa)
 
 # Breakdownschets
 

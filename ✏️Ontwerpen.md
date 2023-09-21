@@ -9,3 +9,10 @@
 # Schets mobile versie
 
 ![b5cb00c6-5394-4aa2-a049-a267bdfae7de](https://github.com/OftewelJustin/your-tribe-squad-page/assets/144004180/61b6d8bd-a4b1-4d29-adc7-22686f3ff782)
+
+# Digitale schets
+
+Om een impressie te krijgen van wat wij wilde maken. 
+
+![squadpage](https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/2d48663b-b1ea-4cda-a755-32eb9405c98a)
+

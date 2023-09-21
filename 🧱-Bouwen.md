@@ -37,7 +37,7 @@ https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/5bbd7eca-
 
 # 5️⃣ Versie 5
 
-We waren er achter gekomen dat onze huidige layout niet paste bij de visitekaartjes. Dus wilde we het anders doen. We wilde van iedereen zijn memoji op de website zetten met een overlay en link naar het visite kaartje. Ook werd hier de slider geïntergreerd naar de main branche. Het was alleen nog niet helemaal responsive. 
+We waren er achter gekomen dat de layout niet paste bij de visitekaartjes. Dus wilde we het anders doen. We wilde van iedereen zijn memoji op de website zetten met een overlay en link naar het visite kaartje. Ook werd hier de slider geïntergreerd naar de main branche. Het was alleen nog niet helemaal responsive. 
 
 https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/9ab7131c-a1d6-4c00-b66f-a3cee17a3244
 

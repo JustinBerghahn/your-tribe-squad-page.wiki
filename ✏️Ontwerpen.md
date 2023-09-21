@@ -8,7 +8,10 @@
 
 # 📱 Schets mobile versie
 
-![b5cb00c6-5394-4aa2-a049-a267bdfae7de](https://github.com/OftewelJustin/your-tribe-squad-page/assets/144004180/61b6d8bd-a4b1-4d29-adc7-22686f3ff782)
+![b5cb00c6-5394-4aa2-a049-a267bdfae7de](https://github.com/OftewelJustin/your-tribe-squad-page/assets/144004180/61b6d8bd-a4b1-4d29-adc7-
+22686f3ff782)
+
+![breakdownschets 2](https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/eeafe27e-9076-4c2c-a46e-4a1575866022)
 
 # 💻 Digitale schets
 

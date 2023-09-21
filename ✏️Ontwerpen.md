@@ -10,7 +10,11 @@
 
 ![b5cb00c6-5394-4aa2-a049-a267bdfae7de](https://github.com/OftewelJustin/your-tribe-squad-page/assets/144004180/61b6d8bd-a4b1-4d29-adc7-22686f3ff782)
 
-![breakdownschets 2](https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/cd5c954f-187b-4002-934d-1ee9571dc462)
+# 🖥️ Breakdownschets L en S scherm 
+
+Wij hebben een ontwerp gemaakt voor een L en S scherm. Wanneer het scherm kleiner wordt komen onze visitekaartje onder elkaar te staan met daaronder de slider. Die laat dan ook i.p.v. drie foto´s, één foto tegelijkertijd zien. 
+
+![breakdownschets2](https://github.com/OftewelJustin/your-tribe-squad-page/assets/40466580/bd0db766-a978-46d2-b707-549438613836)
 
 # 💻 Digitale schets
 
